@@ -1,4 +1,4 @@
-const siteBaseUrl = "https://duanju.one";
+const siteBaseUrl = "https://duanju11.cc";
 const userAgent = "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36";
 const sourceName = "短剧one";
 const tagCacheName = "tags-v1";
