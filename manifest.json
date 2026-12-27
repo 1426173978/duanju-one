@@ -9,5 +9,5 @@
   "hosts": ["duanju.one", "*.duanju.one"],
   "capabilities": ["search"],
   "aliases": ["duanju", "duanjuone"],
-  "baseUrl": "https://duanju.one"
+  "baseUrl": "https://duanju11.one"
 }
