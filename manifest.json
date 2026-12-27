@@ -6,8 +6,8 @@
   "runtime": "js",
   "api": 1,
   "adult": true,
-  "hosts": ["duanju.one", "*.duanju.one"],
+  "hosts": ["duanju11.cc", "*.duanju11.cc"],
   "capabilities": ["search"],
   "aliases": ["duanju", "duanjuone"],
-  "baseUrl": "https://duanju11.one"
+  "baseUrl": "https://duanju11.cc"
 }
